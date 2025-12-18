@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Tự hào QĐNDVN – Lý tưởng sống tuổi trẻ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg,#8b0000,#1c1c1c);
+  color:#fff;
+}
+
+/* ====== HERO ====== */
+.hero{
+  text-align:center;
+  padding:50px 8%;
+}
+.badge{
+  display:inline-block;
+  padding:8px 18px;
+  background:#f5c542;
+  color:#000;
+  border-radius:20px;
+  font-weight:700;
+}
+.logos{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  margin:25px 0;
+  flex-wrap:wrap;
+}
+.logos img{
+  height:80px;
+  background:#fff;
+  padding:10px;
+  border-radius:14px;
+}
+.hero-image img{
+  width:100%;
+  max-width:900px;
+  border-radius:18px;
+  margin:25px 0;
+  box-shadow:0 10px 30px rgba(0,0,0,.6);
+}
+.hero h1{
+  font-size:36px;
+  margin:20px 0 10px;
+  animation: fadeUp 1.2s ease;
+}
+.hero p{
+  font-size:18px;
+  opacity:.9;
+}
+
+/* ====== MARQUEE ====== */
+.marquee{
+  overflow:hidden;
+  white-space:nowrap;
+  margin:20px 0;
+}
+.marquee span{
+  display:inline-block;
+  padding-left:100%;
+  animation: run 18s linear infinite;
+  font-weight:600;
+  color:#ffd700;
+}
+@keyframes run{
+  from{transform:translateX(0)}
+  to{transform:translateX(-100%)}
+}
+
+/* ====== SECTION ====== */
+section{
+  padding:60px 8%;
+}
+.section-title{
+  font-size:28px;
+  margin-bottom:25px;
+  border-left:6px solid #ffd700;
+  padding-left:15px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.card{
+  background:rgba(255,255,255,.1);
+  padding:20px;
+  border-radius:16px;
+  animation: fadeUp 1s ease;
+}
+
+/* ====== EFFECT ====== */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(30px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* ====== FOOTER ====== */
+footer{
+  background:#0f1115;
+  text-align:center;
+  padding:40px 8%;
+  margin-top:60px;
+}
+footer h3{
+  margin-bottom:10px;
+}
+footer a{
+  color:#ffd700;
+  text-decoration:none;
+}
+.footer-line{
+  width:90px;
+  height:3px;
+  background:#ffd700;
+  margin:20px auto;
+}
+.small{
+  font-size:14px;
+  opacity:.8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="badge">🎖 Kỷ niệm 79 năm (22/12/1944 – 22/12/2023)</div>
+
+  <div class="logos">
+    <img src="assets/logo-qdnd.png">
+    <img src="assets/logo-doan.png">
+    <img src="assets/logo-truong.png">
+  </div>
+
+  <div class="hero-image">
+    <img src="assets/hero-bg.png">
+  </div>
+
+  <h1>TỰ HÀO QUÂN ĐỘI NHÂN DÂN VIỆT NAM</h1>
+  <p>LÝ TƯỞNG SỐNG TUỔI TRẺ HỌC SINH THPT</p>
+
+  <div class="marquee">
+    <span>Giữ gìn truyền thống – Nuôi dưỡng khát vọng – Rèn bản lĩnh – Sống có trách nhiệm</span>
+  </div>
+</div>
+
+<!-- LỊCH SỬ -->
+<section>
+  <div class="section-title">📜 LỊCH SỬ QUÂN ĐỘI NHÂN DÂN VIỆT NAM</div>
+  <div class="grid">
+    <div class="card">22/12/1944 – Thành lập Đội Việt Nam Tuyên truyền Giải phóng quân</div>
+    <div class="card">1954 – Chiến thắng Điện Biên Phủ lừng lẫy năm châu</div>
+    <div class="card">1975 – Giải phóng miền Nam, thống nhất đất nước</div>
+    <div class="card">Ngày nay – Quân đội chính quy, tinh nhuệ, hiện đại</div>
+  </div>
+</section>
+
+<!-- TRUYỀN THỐNG -->
+<section>
+  <div class="section-title">⭐ TRUYỀN THỐNG VẺ VANG</div>
+  <div class="grid">
+    <div class="card">Trung với Đảng – Hiếu với dân</div>
+    <div class="card">Nhiệm vụ nào cũng hoàn thành</div>
+    <div class="card">Khó khăn nào cũng vượt qua</div>
+    <div class="card">Kẻ thù nào cũng đánh thắng</div>
+  </div>
+</section>
+
+<!-- LÝ TƯỞNG -->
+<section>
+  <div class="section-title">🔥 LÝ TƯỞNG SỐNG TUỔI TRẺ</div>
+  <div class="marquee">
+    <span>Học sinh THPT noi gương Bộ đội Cụ Hồ – sống có ước mơ, hoài bão, trách nhiệm với Tổ quốc</span>
+  </div>
+</section>
+
+<!-- HÀNH ĐỘNG -->
+<section>
+  <div class="section-title">✅ HÀNH ĐỘNG CỦA HỌC SINH THPT</div>
+  <div class="grid">
+    <div class="card">Học tập nghiêm túc – rèn luyện đạo đức</div>
+    <div class="card">Chấp hành kỷ luật – nội quy nhà trường</div>
+    <div class="card">Tham gia hoạt động Đoàn – tình nguyện</div>
+    <div class="card">Sẵn sàng thực hiện nghĩa vụ khi Tổ quốc cần</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <h3>Website chuyên đề</h3>
+  <p>TỰ HÀO QUÂN ĐỘI NHÂN DÂN VIỆT NAM – LÝ TƯỞNG SỐNG TUỔI TRẺ</p>
+
+  <div class="footer-line"></div>
+
+  <p><strong>Tác giả:</strong> ĐỔ CHÍ HẠO</p>
+  <p><strong>Email:</strong> <a href="mailto:dochihao.fpt504@gmail.com">dochihao.fpt504@gmail.com</a></p>
+
+  <p class="small">
+    <strong>Thành viên:</strong><br>
+    Trần Minh Văn, Phạm Trí Thức, Dương Chí Nguyễn, Trần Chí Nguyện,<br>
+    Huỳnh Văn Đặng, Đỗ Huỳnh Xuân Nghi, Ngô Cẩm Nhi, Nguyễn Thanh Thoảng
+  </p>
+
+  <p class="small">© 2024 – THPT Ninh Thạnh Lợi (Cà Mau)</p>
+</footer>
+
+</body>
+</html>
